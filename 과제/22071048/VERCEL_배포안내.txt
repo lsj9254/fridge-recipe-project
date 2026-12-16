@@ -1,0 +1,14 @@
+냉장고 - AI 레시피 추천 서비스 배포 안내
+
+1. Vercel에서 새 프로젝트를 만들 때 GitHub 저장소를 가져옵니다.
+2. Root Directory(루트 디렉터리)는 반드시 22071048 로 지정합니다.
+3. Framework Preset은 Next.js로 선택합니다.
+4. Build Command는 기본값(next build)을 사용합니다.
+5. Deploy를 누릅니다.
+
+수정 내용:
+- jsconfig.json을 추가해 @/components, @/data 경로 별칭을 인식하도록 수정했습니다.
+- 앱의 기존 기능과 파일은 삭제하지 않았습니다.
+
+참고:
+- 현재 프로젝트는 외부 AI API가 연결된 상태가 아니라, 등록한 재료와 예시 레시피 데이터를 비교하는 규칙 기반 추천 서비스입니다.
