@@ -1,22 +1,10 @@
 {
-
-Copy path
-
-compilerOptions
-:
-{
-
-Copy path
-
-paths
-:
-{
-
-Copy path
-
-@/*
-:
-[ … ]
+  "compilerOptions": {
+    "paths": {
+      "@/*": ["./*"]
+    }
+  }
+}
       ]
     }
   }
