@@ -1,4 +1,4 @@
-import RecipeExplorer from "@/components/RecipeExplorer";
+import RecipeExplorer from "../../components/RecipeExplorer";
 export const metadata = { title: "레시피 추천 | 냉장고 털기" };
 export default function RecipesPage() {
   return <section className="page">
