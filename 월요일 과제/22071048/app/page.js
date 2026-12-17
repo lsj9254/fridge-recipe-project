@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { recipes } from "@/data/recipes";
+import { recipes } from "../data/recipes";
 
 export default function HomePage() {
   return <>
