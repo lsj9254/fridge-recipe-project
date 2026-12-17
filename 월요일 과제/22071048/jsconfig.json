@@ -1,9 +1,22 @@
 {
-  "compilerOptions": {
-    "baseUrl": ".",
-    "paths": {
-      "@/*": [
-        "./*"
+
+Copy path
+
+compilerOptions
+:
+{
+
+Copy path
+
+paths
+:
+{
+
+Copy path
+
+@/*
+:
+[ … ]
       ]
     }
   }
