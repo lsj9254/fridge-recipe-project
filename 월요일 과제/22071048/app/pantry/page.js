@@ -1,4 +1,4 @@
-import PantryManager from ../../components/PantryManager";
+import PantryManager from "../../components/PantryManager";
 export const metadata = { title: "냉장고 재료 관리 | 냉장고 털기" };
 export default function PantryPage() {
   return <section className="page">
